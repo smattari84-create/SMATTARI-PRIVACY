@@ -30,7 +30,7 @@
     <li>Payment method and payment-verification status, where relevant to the order</li>
   </ul>
   <p>The app may store cart contents and delivery addresses locally on your device so that they remain available while using the app. This locally stored information is not the same as an account profile on our server. You can manage locally saved addresses and clear app data through your device settings; uninstalling the app may also remove locally stored app data.</p>
-  <p>If you submit a product review, we handle the review content and the associated product/order information needed to display, moderate, and support the review.</p>
+  <p>If you submit a product review, we handle the order number, checkout mobile number, product, rating, and review text to verify that the order was delivered and included that product. Public review displays use the label "Verified customer"; your checkout phone number is not displayed publicly.</p>
 
   <h2>2. How we use information</h2>
   <p>We use information to:</p>
@@ -38,13 +38,13 @@
     <li>Process orders, calculate shipping, arrange delivery, and provide customer support</li>
     <li>Contact you about order confirmation, delivery, payment verification, or an issue with your order</li>
     <li>Provide order tracking and protect order information from unauthorised access</li>
-    <li>Display and moderate product reviews</li>
+    <li>Verify, display, and moderate product reviews</li>
     <li>Maintain business and transaction records, prevent misuse, improve reliability, and comply with legal obligations</li>
   </ul>
   <p>We do not sell personal information or share it with unrelated third parties for their independent marketing.</p>
 
   <h2>3. Order tracking and access security</h2>
-  <p>To protect order details, order tracking uses the order number together with a separate private access code. The access code is not the same as your mobile number. The app sends the code for verification; our backend stores a SHA-256 hash of the access code rather than the plain code. Keep your access code private and do not share it publicly.</p>
+  <p>To protect order details, order tracking uses the order number together with a separate private 64-character access code. The access code is not the same as your mobile number. The app sends the code for verification; our backend stores a SHA-256 hash of the access code rather than the plain code. Keep both your order number and access code private; anyone who has both may be able to view the order information.</p>
   <p>We also use rate-limiting and security controls for certain requests. These controls may process a hashed or otherwise protected network identifier, such as an IP-based identifier, to reduce automated or abusive lookups.</p>
 
   <h2>4. Storage, service providers, and sharing</h2>
@@ -52,7 +52,8 @@
   <p>We take reasonable steps to use service providers for the purposes described in this policy. Their own privacy terms may also apply to their services.</p>
 
   <h2>5. Payments</h2>
-  <p>The app supports the payment methods shown at checkout, which may include Cash on Delivery (COD) and UPI. For UPI, the current flow may use a QR/payment instruction and manual verification; we may record the selected payment method and whether payment has been verified. Do not send us your UPI PIN, banking password, card PIN, OTP, or other secret payment credentials. We do not need these credentials to confirm an order.</p>
+  <p>The app supports Cash on Delivery (COD) and UPI at checkout. For UPI, the app may open a compatible UPI application with the amount pre-filled or provide a merchant QR code. UPI payments are manually checked against the merchant bank account before an order is marked paid. The payment screen provides a 10-minute payment window. If a payment is delayed or money appears debited after the window expires, contact support and do not pay again until the payment status has been checked.</p>
+  <p>We may record the selected payment method and payment-verification status. Do not send us your UPI PIN, banking password, card PIN, OTP, or other secret payment credentials. We do not need these credentials to confirm an order.</p>
 
   <h2>6. Data retention and deletion requests</h2>
   <p>We retain order, delivery, review, and support information for as long as reasonably necessary to fulfil orders, provide support, maintain accounting and business records, resolve disputes, prevent fraud or misuse, and meet legal requirements. The applicable retention period depends on the type of information and the reason it is held.</p>
